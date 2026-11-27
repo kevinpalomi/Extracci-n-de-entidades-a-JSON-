@@ -1,0 +1,13 @@
+# Dataset: se regenera igual con `python prepare_data.py` (semilla fija)
+data/
+
+# Pesos y empaquetado de la entrega
+out/
+entrega/
+entrega.zip
+
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+venv/
+.venv/

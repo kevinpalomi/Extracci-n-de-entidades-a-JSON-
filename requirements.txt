@@ -1,0 +1,7 @@
+# En Colab torch ya viene instalado con CUDA: no lo reinstales desde aquí.
+torch>=2.4
+transformers>=4.51,<5
+peft>=0.14
+datasets>=2.19
+accelerate>=0.34
+huggingface_hub>=0.26
